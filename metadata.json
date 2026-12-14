@@ -1,0 +1,6 @@
+{
+  "name": "VZ Clan",
+  "description": "VZ Clan — O'zbek anime hamjamiyati uchun real-time PWA guruh chati",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
